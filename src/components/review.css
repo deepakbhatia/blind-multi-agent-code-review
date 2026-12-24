@@ -1,0 +1,9 @@
+.review-progress__track { height: 10px; background: #e5e7eb; border-radius: 5px; overflow: hidden; }
+.review-progress__fill { height: 100%; background: #2563eb; transition: width 0.3s; }
+.review-note { color: #555; font-size: 0.9rem; }
+.review-banner { padding: 0.75rem 1rem; border-radius: 6px; margin: 0.75rem 0; }
+.review-banner--blind { background: #eef2ff; border: 1px solid #6366f1; }
+.review-banner--warn { background: #fffbeb; border: 1px solid #f59e0b; }
+.review-banner--error { background: #fef2f2; border: 1px solid #ef4444; }
+.review-header { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+.review-badge { padding: 0.15rem 0.6rem; border-radius: 999px; background: #e5e7eb; font-size: 0.85rem; }

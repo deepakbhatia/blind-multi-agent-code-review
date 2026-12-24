@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.amplify/
+
+# Amplify generated files (committed when deploying; excluded locally to avoid accidental overwrites)
+amplify_outputs.json
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Vitest coverage
+coverage/
+
+# Excluded from the public repo
+docs/
+scripts/
+policy.json
+*.policy.json
+
+# Secrets and credentials
+.env*
+*.pem
+*.key
+credentials
+credentials.json
+*.credentials
+
+# Generated Amplify config
+amplify_outputs.json
+amplify_outputs*.json
+.amplify/
+
+# Test artifacts
+playwright-report/
+test-results/

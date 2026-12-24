@@ -1,0 +1,11 @@
+.sessions-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.sessions-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; margin: 0.75rem 0 1.5rem; }
+.submission-card { display: flex; flex-direction: column; gap: 0.5rem; padding: 0.85rem; border: 1px solid #ddd; border-radius: 8px; color: inherit; text-decoration: none; background: #fff; }
+.submission-card:hover, .submission-card:focus-visible { border-color: #0972d3; box-shadow: 0 1px 6px rgba(0,0,0,.15); }
+.submission-card__row { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #555; }
+.submission-card__preview { margin: 0; padding: 0.4rem; background: #f4f4f4; border-radius: 4px; font-size: 0.8rem; overflow: hidden; white-space: pre; text-overflow: ellipsis; min-height: 3.6em; }
+.status-badge { padding: 0.1rem 0.5rem; border-radius: 999px; font-size: 0.75rem; font-weight: 600; }
+.status-badge--PENDING { background: #e9ebed; color: #414d5c; }
+.status-badge--IN_REVIEW { background: #d3e7f9; color: #0b4f8a; }
+.status-badge--READY_TO_UNLOCK { background: #fff0cc; color: #7a5200; }
+.status-badge--UNLOCKED { background: #d6f0dc; color: #14602a; }
